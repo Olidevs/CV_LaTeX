@@ -1,16 +1,15 @@
 # Fdb version 4
-["biber mmayer"] 1717142010.79877 "mmayer.bcf" "mmayer.bbl" "mmayer" 1717142186.86867 0
-  "mmayer.bcf" 1717142186.41965 108748 aefb83966e1bc0c020aee7008970563c "pdflatex"
+["biber mmayer"] 0 "mmayer.bcf" "mmayer.bbl" "mmayer" 1717147216.39691 -1
+  "mmayer.bcf" 1717147215.93862 108748 aefb83966e1bc0c020aee7008970563c "pdflatex"
   "sample.bib" 1717141771.6031 805 53d399a85790fb9467f35c1a9637f156 ""
   (generated)
   "mmayer.bbl"
   "mmayer.blg"
   (rewritten before read)
-["pdflatex"] 1717142183.79161 "c:/Users/Admin/Desktop/AltaCV/mmayer.tex" "mmayer.pdf" "mmayer" 1717142186.86978 0
+["pdflatex"] 1717147212.91757 "c:/Users/Admin/Desktop/AltaCV/mmayer.tex" "mmayer.pdf" "mmayer" 1717147216.39809 0
   "C:/Users/Admin/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1717142003.7935 156267 d608e2da752f9c36e18a4d3160286aa0 ""
   "C:/Users/Admin/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1717105661.59619 24243931 914b91e97a50c318ea0423960dbcaba0 ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5brands0.enc" 1651500229 2920 d63721872b8c77041b88e51b8f7c291d ""
-  "C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5brands1.enc" 1651500229 2608 3139db8e1f9371a4f87c0715d17fa217 ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free0.enc" 1651500229 3083 a707712f77b073b3833e4b1334a30e99 ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free1.enc" 1651500229 3042 0e2b14b9be7d01075a4c4591d5d1781b ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free2.enc" 1651500229 2906 e48aa7c95dea478a2e011bcb4f7878c9 ""
@@ -20,7 +19,6 @@
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/tfm/jknappen/ec/ecrm1000.tfm" 993062122 3148 7e594c8240c71e432203f65ab5f95a51 ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1233951848 1004 54797486969f23fa377b128694d548df ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/tfm/public/fontawesome5/fa5brands0.tfm" 1651500229 1380 a61d7c2860b3f6d342213a6b9b229e9e ""
-  "C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/tfm/public/fontawesome5/fa5brands1.tfm" 1651500229 1140 0a3461c8ac1b92031890aa540c40b3b4 ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/tfm/public/fontawesome5/fa5free0regular.tfm" 1651500229 1132 8aee78c25f591abde3c9ce09e694423f ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/tfm/public/fontawesome5/fa5free0solid.tfm" 1651500229 1328 8843c76048ec1e1c4b2d1007558b8833 ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/tfm/public/fontawesome5/fa5free1regular.tfm" 1651500229 1204 3c27bf26105e0c1f2d31dba92f1c652d ""
@@ -168,7 +166,6 @@
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/tex/latex/fontawesome5/fontawesome5-mapping.def" 1651500229 107808 07e47606922c76b1824e149c54155c4c ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/tex/latex/fontawesome5/fontawesome5.sty" 1651500229 8112 16dbb19fca3f2df864fea49874356f35 ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/tex/latex/fontawesome5/ufontawesomebrands0.fd" 1651500229 1206 b35c804e364d46e802702be118632c48 ""
-  "C:/Users/Admin/AppData/Local/Programs/MiKTeX/tex/latex/fontawesome5/ufontawesomebrands1.fd" 1651500229 1206 a6047d8ca39642274359fe431b3f4af5 ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/tex/latex/fontawesome5/ufontawesomefree0.fd" 1651500229 980 f00df3fe21ca0934b441dacef142037f ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/tex/latex/fontawesome5/ufontawesomefree1.fd" 1651500229 980 1b42613a5245ed252c04030af746d737 ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/tex/latex/fontawesome5/ufontawesomefree2.fd" 1651500229 980 38ce61da47d1ba16e56a2e312b56a515 ""
@@ -248,14 +245,14 @@
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/tex/latex/xcolor/xcolor.sty" 1700127522 55487 80a65caedd3722f4c20a14a69e785d8f ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/tex/latex/xkeyval/xkeyval.sty" 1656236919 4937 4ce600ce9bd4ec84d0250eb6892fcf4f ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/tex/latex/xmpincl/xmpincl.sty" 1633254124 2832 d498c59e94b7dfa3b4bcf74380ad6348 ""
+  "Profile-pic.jpg" 1713624509.064 1298506 d4c4c8dabb4f9e551180dc19365d445e ""
   "altacv.cls" 1717141771.59189 15899 c9b7d15d0ac9f9f9485fde519514abe0 ""
-  "c:/Users/Admin/Desktop/AltaCV/mmayer.tex" 1717142183.00953 10924 2610744312e363d20593e069caed9d65 ""
-  "mmayer-wikipedia-cc-by-2_0.jpg" 1717141771.59622 24666 60df328251258004d4fe53005290e725 ""
-  "mmayer.aux" 1717142186.40819 930 71636cadd62a9b0c0689e7b2784b34da "pdflatex"
-  "mmayer.bbl" 1717142054.28027 6244 956951b1f5dd18538682285f9f995cbd "biber mmayer"
-  "mmayer.out" 1717142185.81631 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "mmayer.run.xml" 1717142186.42265 2412 873d5340c549f683517aa17286ca4614 "pdflatex"
-  "pdfa.xmpi" 1717142184.64877 5042 da2a4de4a22e85c52882217b4a658756 "pdflatex"
+  "c:/Users/Admin/Desktop/AltaCV/mmayer.tex" 1717147203.93282 10990 6d58c12ef33f482c6fc8ef8dabf2b8a1 ""
+  "mmayer.aux" 1717147215.92866 930 71636cadd62a9b0c0689e7b2784b34da "pdflatex"
+  "mmayer.bbl" 1717145520.23879 6244 956951b1f5dd18538682285f9f995cbd "biber mmayer"
+  "mmayer.out" 1717147215.25319 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "mmayer.run.xml" 1717147215.94331 2412 873d5340c549f683517aa17286ca4614 "pdflatex"
+  "pdfa.xmpi" 1717147213.86305 5042 9d1f847e9ed68101f00177f080a40f81 "pdflatex"
   "pubs-num.cfg" 1717141771.6031 440 5b971c752dc9a1c7a6dff365ab06bd34 ""
   (generated)
   "mmayer.aux"
