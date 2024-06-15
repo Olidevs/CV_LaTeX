@@ -25,6 +25,19 @@
 % The paracol package lets you typeset columns of text in parallel
 \usepackage{paracol}
 
+% Para el tema de las skills
+\usepackage{tabularx}
+\usepackage{amssymb}
+\usepackage{array}
+
+
+\newcommand{\circleicon}{\ensuremath{\bullet}} % Define el círculo lleno
+\newcommand{\emptycircleicon}{\ensuremath{\circ}} % Define el círculo vacío
+
+\newcommand{\rating}[2]{% Define el comando para mostrar la puntuación
+    \foreach \i in {1,...,#1} {\circleicon}%
+    \foreach \i in {#1,...,4} {\emptycircleicon}%
+}
 
 % Change the font if you want to, depending on whether
 % you're using pdflatex or xelatex/lualatex
@@ -90,7 +103,7 @@
 
 \begin{document}
 \name{Oliver Fernandez-Alvarez}
-\tagline{Electrical engineer \& Coding Geek}
+\tagline{Electrical engineer}
 % Cropped to square from https://en.wikipedia.org/wiki/Marissa_Mayer#/media/File:Marissa_Mayer_May_2014_(cropped).jpg, CC-BY 2.0
 %% You can add multiple photos on the left or right
 \photoR{2.5cm}{Profile-pic}
@@ -158,12 +171,12 @@
 \begin{itemize}
 \item Belonging to product development center to design passenger boarding bridges in United States airports.
 \item Working as an electrical engineer to provide technical support while manufacturing, make project documentation and electrical design.
-\item Daily tasks involved using software tools such as: Eplan, Dialux, Excel, Autocad…
+\item Daily tasks involved using software tools such as: Eplan, Dialux, Excel, Autocad, SAP…
 \end{itemize}
 
 \divider
 
-\cvevent{Intern \& Junior engineer}{UPintelligence}{Jan 2019 -- July 2019}{Asturias, SP}
+\cvevent{Intern \& Junior engineer}{UPintelligence}{Jan 2020 -- July 2020}{Asturias, SP}
 
 \begin{itemize}
 \item Working as a technical engineer in a digital transformation startup. Daily tasks are related to electronics and programming.
@@ -179,49 +192,91 @@
 % \item Developed targeted advertisement in order to use user's search queries and show them related ads
 % \end{itemize}
 
-\cvsection{A Day of My Life}
+\cvsection{Skills}
 
 % Adapted from @Jake's answer from http://tex.stackexchange.com/a/82729/226
 % \wheelchart{outer radius}{inner radius}{
 % comma-separated list of value/text width/color/detail}
 % Some ad-hoc tweaking to adjust the labels so that they don't overlap
-\hspace*{-1em}  %% quick hack to move the wheelchart a bit left
-\wheelchart{1.5cm}{0.5cm}{%
-  10/13em/accent!30/Sleeping \& dreaming about work,
-  25/9em/accent!60/Public resolving issues with Yahoo!\ investors,
-  5/11em/accent!10/\footnotesize\\[1ex]New York \& San Francisco Ballet Jawbone board member,
-  20/11em/accent!40/Spending time with family,
-  5/8em/accent!20/\footnotesize Business development for Yahoo!\ after the Verizon acquisition,
-  30/9em/accent/Showing Yahoo!\ \mbox{employees} that their work has meaning,
-  5/8em/accent!20/Baking cupcakes
-}
+
+% \hspace*{-1em}  %% quick hack to move the wheelchart a bit left
+% \wheelchart{1.5cm}{0.5cm}{%
+%   10/13em/accent!30/Sleeping \& dreaming about work,
+%   25/9em/accent!60/Public resolving issues with Yahoo!\ investors,
+%   5/11em/accent!10/\footnotesize\\[1ex]New York \& San Francisco Ballet Jawbone board member,
+%   20/11em/accent!40/Spending time with family,
+%   5/8em/accent!20/\footnotesize Business development for Yahoo!\ after the Verizon acquisition,
+%   30/9em/accent/Showing Yahoo!\ \mbox{employees} that their work has meaning,
+%   5/8em/accent!20/Baking cupcakes
+% }
+
+\begin{tabularx}{\textwidth}{@{} l X @{}}
+  %\multicolumn{2}{l}{\makebox[1cm]{\includegraphics[width=1cm]{Eplan-logo.png}} \makebox[5cm][l]{\textbf{Skill 1}} \makebox[2cm][r]{\makebox[1cm]{\rating{3}{5}}}} \\
+  %\multicolumn{2}{l}{\makebox[1cm]{\includegraphics[width=1cm]{logo2.png}} \makebox[5cm][l]{\textbf{Skill 2}} \makebox[2cm][r]{\makebox[1cm]{\rating{5}{5}}}} \\
+  \makebox[1cm][c]{\includegraphics[width=1cm]{Eplan-logo.png}} 
+  & 
+  \makebox[1cm][l]{
+      \begin{tabular}{@{}>{\raggedright\arraybackslash}p{6cm} c@{}}
+          \textbf{EPlan} & \rating{4}{5} % EPlan Electrical cabinets & schematics design at TKE Daily use
+      \end{tabular}
+  } \\
+  \makebox[1cm][c]{\includegraphics[width=1cm]{AutoCAD.png}} 
+  & 
+  \makebox[1cm][l]{
+      \begin{tabular}{@{}>{\raggedright\arraybackslash}p{6cm} c@{}}
+          \textbf{Autodesk Autocad} & \rating{4}{5} % Autodesk Autocad Both installation drawings and machine desing Daily use
+      \end{tabular}
+  } \\
+  \makebox[1cm][c]{\includegraphics[width=1cm]{exel.png}} 
+  & 
+  \makebox[1cm][l]{
+      \begin{tabular}{@{}>{\raggedright\arraybackslash}p{6cm} c@{}}
+          \textbf{Excel} & \rating{4}{5} 
+      \end{tabular}
+  } \\
+   \makebox[1cm][c]{\includegraphics[width=1cm]{vba.png}} 
+   & 
+   \makebox[1cm][l]{
+       \begin{tabular}{@{}>{\raggedright\arraybackslash}p{6cm} c@{}}
+           \textbf{Visual basic} & \rating{3}{5}
+       \end{tabular}
+   } \\
+   \makebox[1cm][c]{\includegraphics[width=1cm]{DIalux-modified.png}} 
+   & 
+   \makebox[1cm][l]{
+       \begin{tabular}{@{}>{\raggedright\arraybackslash}p{6cm} c@{}}
+           \textbf{Dialux} & \rating{3}{5} 
+       \end{tabular}
+   } \\
+\end{tabularx}
+
 
 % use ONLY \newpage if you want to force a page break for
 % ONLY the currentc column
-\newpage
+% \newpage
 
-\cvsection{Publications}
+% \cvsection{Publications}
 
-%% Specify your last name(s) and first name(s) as given in the .bib to automatically bold your own name in the publications list.
-%% One caveat: You need to write \bibnamedelima where there's a space in your name for this to work properly; or write \bibnamedelimi if you use initials in the .bib
-%% You can specify multiple names, especially if you have changed your name or if you need to highlight multiple authors.
-\mynames{Lim/Lian\bibnamedelima Tze,
-  Wong/Lian\bibnamedelima Tze,
-  Lim/Tracy,
-  Lim/L.\bibnamedelimi T.}
-%% MAKE SURE THERE IS NO SPACE AFTER THE FINAL NAME IN YOUR \mynames LIST
+% %% Specify your last name(s) and first name(s) as given in the .bib to automatically bold your own name in the publications list.
+% %% One caveat: You need to write \bibnamedelima where there's a space in your name for this to work properly; or write \bibnamedelimi if you use initials in the .bib
+% %% You can specify multiple names, especially if you have changed your name or if you need to highlight multiple authors.
+% \mynames{Lim/Lian\bibnamedelima Tze,
+%   Wong/Lian\bibnamedelima Tze,
+%   Lim/Tracy,
+%   Lim/L.\bibnamedelimi T.}
+% %% MAKE SURE THERE IS NO SPACE AFTER THE FINAL NAME IN YOUR \mynames LIST
 
-\nocite{*}
+% \nocite{*}
 
-\printbibliography[heading=pubtype,title={\printinfo{\faBook}{Books}},type=book]
+% \printbibliography[heading=pubtype,title={\printinfo{\faBook}{Books}},type=book]
 
-\divider
+% \divider
 
-\printbibliography[heading=pubtype,title={\printinfo{\faFile*[regular]}{Journal Articles}}, type=article]
+% \printbibliography[heading=pubtype,title={\printinfo{\faFile*[regular]}{Journal Articles}}, type=article]
 
-\divider
+% \divider
 
-\printbibliography[heading=pubtype,title={\printinfo{\faUsers}{Conference Proceedings}},type=inproceedings]
+% \printbibliography[heading=pubtype,title={\printinfo{\faUsers}{Conference Proceedings}},type=inproceedings]
 
 %% Switch to the right column. This will now automatically move to the second
 %% page if the content is too long.
@@ -229,7 +284,7 @@
 
 \cvsection{About me}
 \begin{quote}
-``Electrical engineering bachelor degree. Energy management master. Apart from the skills learnt in my main studies, I have been trained in the design of PCBs, python/html/css coding and modelling for 3D printing. I'm currently working at Siemens Gamesa and looking for a job to improve my skills and build a successful career''
+Electrical engineering bachelor degree. Energy management master. Apart from the skills learnt in my main studies, I have been trained in the design of PCBs, python/html/css coding and modelling for 3D printing. I'm currently working at Siemens Gamesa and looking for a job to improve my skills and build a successful career
 \end{quote}
 
 \cvsection{Most Proud of}
@@ -274,24 +329,24 @@
 
 \cvsection{Education}
 
-\cvevent{M.S.\ in Computer Science}{Stanford University}{Sept 1997 -- June 1999}{}
+\cvevent{M. C. \ in Energy management}{Oviedo University}{Sept 2019 -- June 2020}{}
 
 \divider
 
-\cvevent{B.S.\ in Symbolic Systems}{Stanford University}{Sept 1993 -- June 1997}{}
+\cvevent{B. D. \ in Electric engineering}{Oviedo University}{Sept 2014 -- June 2019}{}
 
-\newpage
+% \newpage
 
-\cvsection{Referees}
+% \cvsection{Referees}
 
-% \cvref{name}{email}{mailing address}
-\cvref{Prof.\ Alpha Beta}{Institute}{a.beta@university.edu}
-{Address Line 1\\Address line 2}
+% % \cvref{name}{email}{mailing address}
+% \cvref{Prof.\ Alpha Beta}{Institute}{a.beta@university.edu}
+% {Address Line 1\\Address line 2}
 
-\divider
+% \divider
 
-\cvref{Prof.\ Gamma Delta}{Institute}{g.delta@university.edu}
-{Address Line 1\\Address line 2}
+% \cvref{Prof.\ Gamma Delta}{Institute}{g.delta@university.edu}
+% {Address Line 1\\Address line 2}
 
 \end{paracol}
 
