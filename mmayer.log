@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (MiKTeX 24.4) (preloaded format=pdflatex 2024.5.30)  31 MAY 2024 11:59
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (MiKTeX 24.4) (preloaded format=pdflatex 2024.5.30)  15 JUN 2024 14:04
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1026,49 +1026,49 @@ LaTeX Font Info:    Font shape `T1/lato-TLF/b/n' will be
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\\' on input line 200.
+(hyperref)                removing `\\' on input line 197.
 
 
-Underfull \hbox (badness 10000) in paragraph at lines 200--200
+Underfull \hbox (badness 10000) in paragraph at lines 197--197
  [][][][]
  []
 
 
-Overfull \hbox (26.09247pt too wide) in paragraph at lines 191--200
+Overfull \hbox (26.09247pt too wide) in paragraph at lines 188--197
  []|  [] 
  []
 
 LaTeX Font Info:    Font shape `T1/lato-TLF/m/it' will be
-(Font)              scaled to size 10.0pt on input line 219.
-LaTeX Font Info:    Trying to load font information for U+fontawesomefree3 on input line 227.
+(Font)              scaled to size 10.0pt on input line 216.
+LaTeX Font Info:    Trying to load font information for U+fontawesomefree3 on input line 224.
 (C:\Users\Admin\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontawesomefree3.fd)
 LaTeX Font Info:    Font shape `T1/lato-TLF/m/it' will be
-(Font)              scaled to size 12.0pt on input line 234.
+(Font)              scaled to size 12.0pt on input line 231.
 
-Overfull \hbox (1.59999pt too wide) in paragraph at lines 240--240
+Overfull \hbox (1.59999pt too wide) in paragraph at lines 237--237
 []|[]| 
  []
 
 
-Overfull \hbox (1.59999pt too wide) in paragraph at lines 244--244
+Overfull \hbox (1.59999pt too wide) in paragraph at lines 241--241
 []|[]| 
  []
 
 
-Overfull \hbox (1.59999pt too wide) in paragraph at lines 248--248
+Overfull \hbox (1.59999pt too wide) in paragraph at lines 245--245
 []|[]| 
  []
 
 
-Overfull \hbox (1.59999pt too wide) in paragraph at lines 252--252
-[]|[]| 
+Underfull \hbox (badness 1275) in paragraph at lines 245--245
+[]|\T1/lato-TLF/m/n/10 It means a great pro-fes-sional 
  []
 
 [1
 
 {C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lato/a_cl4kdn.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free0.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free2.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free1.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5brands0.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5brands1.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lato/a_rt66h3.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free3.enc} <./Profile-pic.jpg>]
 LaTeX Font Info:    Font shape `T1/lato-TLF/b/n' will be
-(Font)              scaled to size 9.0pt on input line 290.
+(Font)              scaled to size 9.0pt on input line 288.
  [2] (mmayer.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
@@ -1081,15 +1081,15 @@ Package logreq Info: Writing requests to 'mmayer.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 40904 strings out of 474313
- 817927 string characters out of 5739306
- 1978907 words of memory out of 5000000
- 62715 multiletter control sequences out of 15000+600000
- 897865 words of font info for 82 fonts, out of 8000000 for 9000
+ 40905 strings out of 474313
+ 817942 string characters out of 5739306
+ 1976907 words of memory out of 5000000
+ 62716 multiletter control sequences out of 15000+600000
+ 897868 words of font info for 82 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  125i,10n,121p,1161b,3240s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome5/FontAwesome5Brands-Regular.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome5/FontAwesome5Free-Regular.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome5/FontAwesome5Free-Solid.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/typoland/lato/Lato-Bold.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/typoland/lato/Lato-Italic.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/typoland/lato/Lato-Regular.pfb>
-Output written on mmayer.pdf (2 pages, 1478135 bytes).
+Output written on mmayer.pdf (2 pages, 1474794 bytes).
 PDF statistics:
  95 PDF objects out of 1000 (max. 8388607)
  7 named destinations out of 1000 (max. 500000)

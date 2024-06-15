@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber mmayer"] 0 "mmayer.bcf" "mmayer.bbl" "mmayer" 1717149557.42545 -1
-  "mmayer.bcf" 1717149556.97714 108748 aefb83966e1bc0c020aee7008970563c "pdflatex"
+["biber mmayer"] 1718452522.71535 "mmayer.bcf" "mmayer.bbl" "mmayer" 1718453087.74195 0
+  "mmayer.bcf" 1718453087.28958 108748 aefb83966e1bc0c020aee7008970563c "pdflatex"
   "sample.bib" 1717141771.6031 805 53d399a85790fb9467f35c1a9637f156 ""
   (generated)
   "mmayer.bbl"
   "mmayer.blg"
   (rewritten before read)
-["pdflatex"] 1717149553.93573 "c:/Users/Admin/Desktop/AltaCV/mmayer.tex" "mmayer.pdf" "mmayer" 1717149557.42657 0
+["pdflatex"] 1718453083.70198 "c:/Users/Admin/Desktop/AltaCV/mmayer.tex" "mmayer.pdf" "mmayer" 1718453087.74307 0
   "C:/Users/Admin/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1717142003.7935 156267 d608e2da752f9c36e18a4d3160286aa0 ""
   "C:/Users/Admin/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1717105661.59619 24243931 914b91e97a50c318ea0423960dbcaba0 ""
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5brands0.enc" 1651500229 2920 d63721872b8c77041b88e51b8f7c291d ""
@@ -250,12 +250,12 @@
   "C:/Users/Admin/AppData/Local/Programs/MiKTeX/tex/latex/xmpincl/xmpincl.sty" 1633254124 2832 d498c59e94b7dfa3b4bcf74380ad6348 ""
   "Profile-pic.jpg" 1713624509.064 1298506 d4c4c8dabb4f9e551180dc19365d445e ""
   "altacv.cls" 1717141771.59189 15899 c9b7d15d0ac9f9f9485fde519514abe0 ""
-  "c:/Users/Admin/Desktop/AltaCV/mmayer.tex" 1717149545.98194 11001 d9e4a0b8685312ff9516671faa50c93f ""
-  "mmayer.aux" 1717149556.96828 930 71636cadd62a9b0c0689e7b2784b34da "pdflatex"
-  "mmayer.bbl" 1717145520.23879 6244 956951b1f5dd18538682285f9f995cbd "biber mmayer"
-  "mmayer.out" 1717149556.31615 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "mmayer.run.xml" 1717149556.98126 2412 873d5340c549f683517aa17286ca4614 "pdflatex"
-  "pdfa.xmpi" 1717149554.84504 5042 7336a3c9d7a1211f08f41d705c064f44 "pdflatex"
+  "c:/Users/Admin/Desktop/AltaCV/mmayer.tex" 1718453082.87118 11353 7b64acb72e301a2ace482c8bf1803f18 ""
+  "mmayer.aux" 1718453087.27704 930 71636cadd62a9b0c0689e7b2784b34da "pdflatex"
+  "mmayer.bbl" 1718452525.59328 6244 956951b1f5dd18538682285f9f995cbd "biber mmayer"
+  "mmayer.out" 1718453086.62872 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "mmayer.run.xml" 1718453087.29465 2412 873d5340c549f683517aa17286ca4614 "pdflatex"
+  "pdfa.xmpi" 1718453084.92836 5042 403ac7b65744d91dad646bb0067200b5 "pdflatex"
   "pubs-num.cfg" 1717141771.6031 440 5b971c752dc9a1c7a6dff365ab06bd34 ""
   (generated)
   "mmayer.aux"
