@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (MiKTeX 24.4) (preloaded format=pdflatex 2024.5.30)  15 JUN 2024 18:06
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (MiKTeX 24.4) (preloaded format=pdflatex 2024.5.30)  16 JUN 2024 17:55
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -997,8 +997,6 @@ LaTeX Font Info:    Trying to load font information for U+fontawesomefree0 on in
  (C:\Users\Admin\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontawesomefree0.fd)
 LaTeX Font Info:    Trying to load font information for U+fontawesomefree2 on input line 146.
  (C:\Users\Admin\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontawesomefree2.fd)
-LaTeX Font Info:    Trying to load font information for U+fontawesomefree1 on input line 146.
- (C:\Users\Admin\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontawesomefree1.fd)
 LaTeX Font Info:    Trying to load font information for U+fontawesomebrands0 on input line 146.
  (C:\Users\Admin\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontawesomebrands0.fd)
 LaTeX Font Info:    Font shape `U/fontawesomebrands0/solid/n' in size <8> not available
@@ -1007,6 +1005,11 @@ LaTeX Font Info:    Trying to load font information for U+fontawesomebrands1 on 
  (C:\Users\Admin\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontawesomebrands1.fd)
 LaTeX Font Info:    Font shape `U/fontawesomebrands1/solid/n' in size <8> not available
 (Font)              Font shape `U/fontawesomebrands1/regular/n' tried instead on input line 146.
+
+Underfull \hbox (badness 8170) in paragraph at lines 146--146
+[][] [] [] [] 
+ []
+
 <<ot1.cmap>><<oml.cmap>><<oms.cmap>><<omx.cmap>>
 LaTeX Font Info:    Trying to load font information for U+msa on input line 146.
  (C:\Users\Admin\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
@@ -1016,7 +1019,7 @@ LaTeX Font Info:    Trying to load font information for U+msb on input line 146.
  (C:\Users\Admin\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-<Profile-pic.jpg, id=20, 2601.72pt x 2601.72pt>
+<Profile-pic.jpg, id=19, 2601.72pt x 2601.72pt>
 File: Profile-pic.jpg Graphic file (type jpg)
 <use Profile-pic.jpg>
 Package pdftex.def Info: Profile-pic.jpg  used on input line 146.
@@ -1037,56 +1040,55 @@ LaTeX Font Info:    Font shape `TS1/lato-TLF/m/n' will be
 (Font)              scaled to size 9.0pt on input line 162.
 File: Eplan-logo.png Graphic file (type png)
 <use Eplan-logo.png>
-Package pdftex.def Info: Eplan-logo.png  used on input line 251.
+Package pdftex.def Info: Eplan-logo.png  used on input line 258.
 (pdftex.def)             Requested size: 28.45274pt x 28.448pt.
 File: AutoCAD.png Graphic file (type png)
 <use AutoCAD.png>
-Package pdftex.def Info: AutoCAD.png  used on input line 251.
+Package pdftex.def Info: AutoCAD.png  used on input line 258.
 (pdftex.def)             Requested size: 28.45274pt x 28.51987pt.
 File: exel.png Graphic file (type png)
 <use exel.png>
-Package pdftex.def Info: exel.png  used on input line 251.
+Package pdftex.def Info: exel.png  used on input line 258.
 (pdftex.def)             Requested size: 28.45274pt x 28.448pt.
 File: vba.png Graphic file (type png)
 <use vba.png>
-Package pdftex.def Info: vba.png  used on input line 251.
+Package pdftex.def Info: vba.png  used on input line 258.
 (pdftex.def)             Requested size: 28.45274pt x 28.448pt.
 File: DIalux-modified.png Graphic file (type png)
 <use DIalux-modified.png>
-Package pdftex.def Info: DIalux-modified.png  used on input line 251.
+Package pdftex.def Info: DIalux-modified.png  used on input line 258.
 (pdftex.def)             Requested size: 28.45274pt x 28.44997pt.
+File: SAP.png Graphic file (type png)
+<use SAP.png>
+Package pdftex.def Info: SAP.png  used on input line 258.
+(pdftex.def)             Requested size: 28.45274pt x 28.448pt.
 
-Overfull \hbox (231.03334pt too wide) in paragraph at lines 251--252
+Overfull \hbox (231.03334pt too wide) in paragraph at lines 258--259
 [][]  
  []
 
 LaTeX Font Info:    Font shape `T1/lato-TLF/m/it' will be
-(Font)              scaled to size 10.0pt on input line 286.
+(Font)              scaled to size 10.0pt on input line 293.
 LaTeX Font Info:    Font shape `T1/lato-TLF/m/it' will be
-(Font)              scaled to size 12.0pt on input line 286.
+(Font)              scaled to size 12.0pt on input line 293.
 (C:\Users\Admin\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontawesomefree3.fd)
-Overfull \hbox (1.59999pt too wide) in paragraph at lines 292--292
+Overfull \hbox (1.59999pt too wide) in paragraph at lines 299--299
 []|[]| 
  []
 
 
-Overfull \hbox (1.59999pt too wide) in paragraph at lines 296--296
+Overfull \hbox (1.59999pt too wide) in paragraph at lines 303--303
 []|[]| 
  []
 
-
-Overfull \hbox (1.59999pt too wide) in paragraph at lines 300--300
+(C:\Users\Admin\AppData\Local\Programs\MiKTeX\tex/latex/fontawesome5\ufontawesomefree1.fd)
+Overfull \hbox (1.59999pt too wide) in paragraph at lines 307--307
 []|[]| 
- []
-
-
-Underfull \hbox (badness 1275) in paragraph at lines 300--300
-[]|\T1/lato-TLF/m/n/10 It means a great pro-fes-sional 
  []
 
 [1
 
-{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lato/a_cl4kdn.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free0.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free2.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free1.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5brands0.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5brands1.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lato/a_rt66h3.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free3.enc} <./Profile-pic.jpg> <./Eplan-logo.png> <./AutoCAD.png> <./exel.png> <./vba.png> <./DIalux-modified.png>] (mmayer.aux)
+{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lato/a_cl4kdn.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free0.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free2.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5brands0.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5brands1.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lato/a_rt66h3.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free3.enc}{C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/fontawesome5/fa5free1.enc} <./Profile-pic.jpg> <./Eplan-logo.png> <./AutoCAD.png> <./exel.png> <./vba.png> <./DIalux-modified.png> <./SAP.png>] (mmayer.aux)
  ***********
 LaTeX2e <2023-11-01> patch level 1
 L3 programming layer <2024-05-08>
@@ -1098,17 +1100,17 @@ Package logreq Info: Writing requests to 'mmayer.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 40717 strings out of 474313
- 810312 string characters out of 5739306
- 1971907 words of memory out of 5000000
- 62517 multiletter control sequences out of 15000+600000
- 875149 words of font info for 81 fonts, out of 8000000 for 9000
+ 40723 strings out of 474313
+ 810381 string characters out of 5739306
+ 1972907 words of memory out of 5000000
+ 62523 multiletter control sequences out of 15000+600000
+ 874844 words of font info for 80 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  125i,17n,121p,1161b,2798s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome5/FontAwesome5Brands-Regular.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome5/FontAwesome5Free-Regular.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/public/fontawesome5/FontAwesome5Free-Solid.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/typoland/lato/Lato-Bold.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/typoland/lato/Lato-Italic.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/typoland/lato/Lato-Regular.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-Output written on mmayer.pdf (1 page, 1596585 bytes).
+Output written on mmayer.pdf (1 page, 1607009 bytes).
 PDF statistics:
- 97 PDF objects out of 1000 (max. 8388607)
+ 98 PDF objects out of 1000 (max. 8388607)
  2 named destinations out of 1000 (max. 500000)
- 75 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 80 words of extra memory for PDF output out of 10000 (max. 10000000)
 
