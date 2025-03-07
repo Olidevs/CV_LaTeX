@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.26 (MiKTeX 24.4) (preloaded format=pdflatex 2024.5.30)  30 AUG 2024 17:10
+This is pdfTeX, Version 3.141592653-2.6-1.40.26 (MiKTeX 24.4) (preloaded format=pdflatex 2024.5.30)  7 MAR 2025 18:44
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -1440,7 +1440,7 @@ Package logreq Info: Writing requests to 'mmayer.run.xml'.
 Here is how much of TeX's memory you used:
  40726 strings out of 474313
  810467 string characters out of 5739306
- 1973907 words of memory out of 5000000
+ 1972907 words of memory out of 5000000
  62526 multiletter control sequences out of 15000+600000
  875149 words of font info for 81 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
@@ -1454,7 +1454,7 @@ Lato-Bold.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type1/typolan
 d/lato/Lato-Italic.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/fonts/type
 1/typoland/lato/Lato-Regular.pfb><C:/Users/Admin/AppData/Local/Programs/MiKTeX/
 fonts/type1/public/amsfonts/cm/cmsy10.pfb>
-Output written on mmayer.pdf (1 page, 1607878 bytes).
+Output written on mmayer.pdf (1 page, 1607875 bytes).
 PDF statistics:
  99 PDF objects out of 1000 (max. 8388607)
  2 named destinations out of 1000 (max. 500000)

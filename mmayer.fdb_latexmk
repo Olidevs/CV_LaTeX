@@ -1,11 +1,11 @@
 # Fdb version 4
-["biber mmayer"] 1718467069.23281 "mmayer.bcf" "mmayer.bbl" "mmayer" 1725030634.53381 0
-  "mmayer.bcf" 1725030633.9807 108276 87848237bcc8e57609373a3acf4957e9 "pdflatex"
+["biber mmayer"] 1718467069.23281 "mmayer.bcf" "mmayer.bbl" "mmayer" 1741373082.12312 0
+  "mmayer.bcf" 1741373081.50207 108276 87848237bcc8e57609373a3acf4957e9 "pdflatex"
   (generated)
   "mmayer.bbl"
   "mmayer.blg"
   (rewritten before read)
-["pdflatex"] 1725030630.95788 "c:/Users/Admin/Desktop/AltaCV/mmayer.tex" "mmayer.pdf" "mmayer" 1725030634.53486 0
+["pdflatex"] 1741373078.09778 "c:/Users/Admin/Desktop/AltaCV/mmayer.tex" "mmayer.pdf" "mmayer" 1741373082.12421 0
   "AutoCAD.png" 1716676275.8115 4051 cb1f12e0b32d22748e00ce2f85b7ff15 ""
   "C:/Users/Admin/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1718466414.92243 156267 d608e2da752f9c36e18a4d3160286aa0 ""
   "C:/Users/Admin/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1717105661.59619 24243931 914b91e97a50c318ea0423960dbcaba0 ""
@@ -263,13 +263,13 @@
   "Profile-pic.jpg" 1713624509.064 1298506 d4c4c8dabb4f9e551180dc19365d445e ""
   "SAP.png" 1716676821.16312 14355 68ac8f70709c610ad08e3712a8a62485 ""
   "altacv.cls" 1717141771.59189 15899 c9b7d15d0ac9f9f9485fde519514abe0 ""
-  "c:/Users/Admin/Desktop/AltaCV/mmayer.tex" 1725030626.23502 13793 d40f4e451733681895be0f3214c5c72f ""
+  "c:/Users/Admin/Desktop/AltaCV/mmayer.tex" 1741373072.55876 13794 49c3a84d4d6a7de39f6c330b874e5edb ""
   "exel.png" 1716676876.24378 14691 40ecd4f496d4c2b80ef808b2f1e71b93 ""
-  "mmayer.aux" 1725030633.97099 279 5dafd4109bbe52146f27752e096995a6 "pdflatex"
+  "mmayer.aux" 1741373081.48548 279 5dafd4109bbe52146f27752e096995a6 "pdflatex"
   "mmayer.bbl" 1718467072.02618 486 e75d7e0db03f09d45b25df2f538bb294 "biber mmayer"
-  "mmayer.out" 1725030633.21892 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "mmayer.run.xml" 1725030633.98163 2412 873d5340c549f683517aa17286ca4614 "pdflatex"
-  "pdfa.xmpi" 1725030631.79677 5042 f8f3f4f11530f79e4e2894b408d07846 "pdflatex"
+  "mmayer.out" 1741373080.73535 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "mmayer.run.xml" 1741373081.50526 2412 873d5340c549f683517aa17286ca4614 "pdflatex"
+  "pdfa.xmpi" 1741373079.38547 5042 08bdde51d7f6c9b8c292fe6b5ebff4db "pdflatex"
   "pubs-num.cfg" 1717141771.6031 440 5b971c752dc9a1c7a6dff365ab06bd34 ""
   "vba.png" 1716740005.74633 64444 a496249894cb965c1316fa097b52af65 ""
   (generated)
